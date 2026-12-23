@@ -1,0 +1,30 @@
+# Build artifacts
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.list
+*.map
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Raw media (keep lightweight PNG plots in docs/assets/)
+*.MOV
+*.mov
+*.HEIC
+*.heic
+
+# OS / IDE
+.DS_Store
+Thumbs.db
